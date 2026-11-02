@@ -10,3 +10,6 @@ Documentacio de
 
 Documentacion de 
 [Tabla de Kanban.pdf](https://github.com/user-attachments/files/34275205/Tabla.de.Kanban.pdf)
+
+Documentacion de 
+[Tabla de seguimiento y retrospectiva.pdf](https://github.com/user-attachments/files/34276376/Tabla.de.seguimiento.y.retrospectiva.pdf)
